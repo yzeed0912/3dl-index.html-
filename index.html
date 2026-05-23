@@ -1,0 +1,102 @@
+<section class="faq">
+    <h2>الأسئلة الشائعة</h2>
+    <div class="card">
+        <p><strong>كيف يمكنني الانضمام لوزارة العدل؟</strong></p>
+        <p>يمكنك التقديم عبر ضغط زر "تقديم وزارة العدل" وملء النموذج المطلوب.</p>
+    </div>
+    <div class="card">
+        <p><strong>كم تستغرق مراجعة القضايا؟</strong></p>
+        <p>يتم مراجعة الطلبات خلال 24 إلى 48 ساعة من تاريخ التقديم.</p>
+    </div>
+</section>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>منصة الخدمات العدلية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>المنصة الرسمية لإدارة وتنظيم الخدمات العدلية</h1>
+    </header>
+
+    <main class="container">
+        <!-- قسم القيادة -->
+        <section class="leadership">
+            <h2>قيادة الوزارة</h2>
+            <div class="leadership-grid">
+                <div class="card"><h3>وزير العدل</h3><p>لا يوجد</p></div>
+                <div class="card"><h3>نائب وزير العدل</h3><p>لا يوجد</p></div>
+                <div class="card"><h3>مستشار وزير العدل</h3><p>لا يوجد</p></div>
+            </div>
+        </section>
+
+        <!-- قسم الأزرار -->
+        <section class="actions">
+            <button class="btn">تقديم وزارة العدل</button>
+            <button class="btn">تقديم قضية</button>
+            <button class="btn">طلب محامي</button>
+            <button class="btn">خدمة الدّين</button>
+        </section>
+    </main>
+
+</body>
+</html>
+body {
+    background-color: #0a0a0a;
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    padding: 40px 0;
+    color: #26a69a;
+}
+
+.leadership-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.card {
+    background: linear-gradient(145deg, #1a1a1a, #0f0f0f);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid #26a69a;
+    transition: transform 0.3s ease;
+}
+
+/* تأثير جمالي عند تمرير الماوس */
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(38, 166, 154, 0.2);
+}
+
+.btn {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    margin: 15px auto;
+    padding: 18px;
+    background-color: transparent;
+    border: 2px solid #26a69a;
+    color: #26a69a;
+    border-radius: 50px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.btn:hover {
+    background-color: #26a69a;
+    color: #000;
+    font-weight: bold;
+}
